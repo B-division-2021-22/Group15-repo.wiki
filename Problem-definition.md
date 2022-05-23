@@ -1,0 +1,4 @@
+#problem definition
+|problem definition|
+|----|
+|Desgine a device that is semi-automatic and the size of the toy should be approx 1ft. It should have black or blue or some attractive color. The device should have a battery life of 1 to 1.5 hours. The cost of the toy must not exceed a budget of 3000, the material which should be used be preferable plastic, the weight of the toy must not exceed a weight 400gm, the device developed should be safe for children of the age 5 to 6 years. The device should be operated by using Bluetooth, the developed device should be able to shoot foam bullets and the toy should be controlled by using a mobile or RC remote, the toy should have a minimum speed of 3m/s to a maximum speed of 4m/s.| 
