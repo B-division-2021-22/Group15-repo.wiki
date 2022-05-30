@@ -1,5 +1,5 @@
 #Group 15
-|si no|Questions|Answer|Objective|Function|Constraint|
+|sino|Questions|Answer|Objective|Function|Constraint|
 |----|----|----|----|----|----|
 |1|Do you want it to be automatic?|It should be semi-auto matic|Yes|||
 |2|What should be the size range of the toy?|1ft approx|Yes|||
