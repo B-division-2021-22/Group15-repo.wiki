@@ -32,6 +32,18 @@ PN toy comapny wants to develop new type of toys with launching or throwing mech
 |4|Materials to be used|Materials should be lightweight|
 |5|Operation hours|The device should be operated for 1-1.5 hrs|
 
+# 1.3 Identifying Client's Objectives
+
+Step 1: Prepare a list of design objectives
+                                                            Table 3: Objectives identified
+
+|Sl.no|Objectives|
+|-----|----------|
+|01|Device should be semi-automatic|
+|02|Device should be portable|
+|03|Machine should be user friendly|
+
+
 
 
 
