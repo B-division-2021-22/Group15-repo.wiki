@@ -2,7 +2,7 @@
 # Need statement:
 PN toy comapny wants to develop new type of toys with launching or throwing mechanisms durable and safe to handle.
 
-# Questions and answers
+# 1.1 Questions and answers
 
                                                              Table 1: Questions and answers
 
@@ -27,7 +27,7 @@ PN toy comapny wants to develop new type of toys with launching or throwing mech
 |Sl.no|observations from surveys|requriements|
 |-----|-------------------------| ------------|
 |1|Weight of device|It should be portable|
-|2|Cost|Device should be within the budget of Rs3000|
+|2|Cost|Device should be built with minimum budget|
 |3|No of bullets to be shooted|It should shoot 1 bullet at a time|
 |4|Materials to be used|Materials should be lightweight|
 |5|Operation hours|The device should be operated for 1-1.5 hrs|
@@ -43,6 +43,20 @@ Step 1: Prepare a list of design objectives
 |02|Device should be portable|
 |03|Machine should be user friendly|
 
+# Problem definition version 1.1:
+ 
+Design a semi automatic launching toy which is able to shoot the bullet, it should be portable and user friendly.
+
+# 1.4 Identifying constraints
+ Step 1: Prepare a list of design constraints
+                                                   Table 4: Identified constraints
+
+|Sl.no|Constraints|
+|-----|-----------|
+|01|the weight of the machine is approx 400g|
+|02|the dimensions of the device are 1ftX1ftX1ft|
+|03|The budget should be around Rs3000-4000|
+|04|Th colour of the device should be blue or black|
 
 
 
