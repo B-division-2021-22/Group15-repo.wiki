@@ -13,4 +13,6 @@
 |08|shoot|
 # 2.2  Function Tree
 ![function tree](https://user-images.githubusercontent.com/105428024/171609480-68a1ba58-1996-4d7c-9ddd-13076ebc4ffd.JPG)
+# 2.3 Function Clustering 
+![function clustering](https://user-images.githubusercontent.com/105427199/171613443-9dc07fcf-706d-442d-9085-0b9ffea3c648.png)
 
