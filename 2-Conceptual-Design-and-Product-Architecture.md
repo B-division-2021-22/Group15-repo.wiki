@@ -24,8 +24,12 @@
 4. Indication Unit
 
 # 2.5 Establishing means-Morphological Chart 
-|Sl.no|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
-|-----|---------|------|------|------|------|
-|1|
+|Sl.no|Functions|Mean 1|Mean 2|Mean 3|
+|-----|---------|------|------|------|
+|1|Movement of launcher|RC|wifi|bluetooth|
+|2|Angle of launcher|Servo motor|belt mechanism|gear mechanism|
+|3|Storage of bullet|Cylindrical|rectangular|Cone|
+|4|wheels|belt mechanism|magnum wheels|rubber wheels|
+|5|indication|LED lights|speaker|Buzzer|
 
 
