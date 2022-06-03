@@ -31,5 +31,7 @@
 |3|Storage of bullet|Cylindrical|rectangular|Cone|
 |4|wheels|belt mechanism|magnum wheels|rubber wheels|
 |5|indication|LED lights|speaker|Buzzer|
-
+|6|Body|Metal|Plastic|Fibres|
+|7|Type of bullet|Plastic|Rubber|Foam|
+|8|Controller|Arduino AtMega 2560|NODE Mcu|Arduino UNO|
 
