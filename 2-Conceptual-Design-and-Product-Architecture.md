@@ -27,7 +27,7 @@
 |Sl.no|Functions|Mean 1|Mean 2|Mean 3|Picture1|Picture2|Picture3|
 |-----|---------|------|------|------|----|----|----|
 |1|Movement of launcher|RC|wifi|bluetooth|
-|2|Angle of launcher|Servo motor|Pulley mechism|gear mechanism|
+|2|Angle of launcher|Servo motor|Pulley mechism|gear mechanism|<|<img src="https://user-images.githubusercontent.com/105427686/171879384-012ec696-4db1-4c81-b160-19a58052a735.gif" height="200" width="200">|
 |3|Storage of bullet|Cylindrical|rectangular|Cone|
 |4|wheels|belt mechanism|magnum wheels|rubber wheels|
 |5|indication|LED lights|speaker|Buzzer|
