@@ -8,18 +8,19 @@ PN toy company wants to develop new type of toys with launching or throwing mech
 
 |sino|Questions|Answer|Objective|Function|Constraint|
 |----|----|----|----|----|----|
-|1|Do you want device to be automatic or manual|It should be semi-automatic |Objective|||
-|2|What should be the size range of the toy?|1ft approx|Yes|||
-|3|what should be the color configuration of the toy?|black and blue or attractive color|Yes|||
-|4|How long it should be operated?|1 to 1.5 hours |Yes|||
-|5|How do you want the device to be operated using Bluetooth or wifi|Bluetooth||Yes||
-|6|What it should shoot?|Foam bulets||Yes||
-|7|How it should be controlled?|mobile or RC||Yes||
-|8|At what speed it should shoot?|3m/s to 4m/s||Yes||
-|9|For what age children do you want?|5 to 6 years|||Yes|
-|10|What should be the range of cost?|3000|||Yes|
-|11|What material it should be made up of?|Plastic|||Yes|
-|12|What should be the weight of the toy?|400 gm|||Yes|
+|1|Do you want device to be automatic or manual|It should be semi-automatic |Objective|
+|2|Toy should be portable or fixed| It should be portable| Objective|
+|2|What should be the size range of the toy?|1ft approx|Constrains|
+|3|what should be the color configuration of the toy?|black and blue or attractive color |Objective|
+|4|How long it should be operated|1 to 1.5 hours |OBjective|
+|5|How do you want the device to be operated using Bluetooth or wifi |Bluetooth||Function|
+|6|What it should shoot?|Foam bullets|Function|
+|7|How it should be controlled?|mobile or RC|Function|
+|8|At what speed it should shoot?|3m/s to 4m/s|Function|
+|9|For what age children do you want?|5 to 6 years |Constrains|
+|10|What should be the range of cost?|with in Rs 4000|Constrains|
+|11|What material it should be made up of?|Plastic|Objective|
+|12|What should be the weight of the toy?|400 gm |Constrains|
 
 # 1.2 Basic survey and requirements
                                                             Table 2: Observation from a literature survey
