@@ -47,7 +47,7 @@ Step 1: Prepare a list of design objectives
 
 # Problem definition version 1.1:
  
-Design a semi automatic launching toy which is able to shoot the bullet with certain angle and proper distance, it should be portable, user friendly and light weight.
+Design a semi automatic Toy launcher which is able to shoot the bullet with certain angle and proper distance, it should be portable, user friendly and light weight.
 
 # 1.4 Identifying constraints
  Step 1: Prepare a list of design constraints
@@ -64,7 +64,7 @@ Design a semi automatic launching toy which is able to shoot the bullet with cer
 |07|the device should be less weighted|
 
 # Problem definition 1.2:
-Design a semi automatic launching toy which is able to shoot the bullet with certain angle and distance, it should be portable , user friendly and light weight and device should be able to shoot 1 bullet at a time, budget to build shouldn't exceed Rs4000 , colour of the device should be blue or black, The device should work for about 1-1.5 hrs. continuously.
+Design a semi automatic Toy launcher which is able to shoot the bullet with certain angle and distance, it should be portable , user friendly and light weight and device should be able to shoot 1 bullet at a time, budget to build shouldn't exceed Rs4000 , colour of the device should be blue or black, The device should work for about 1-1.5 hrs. continuously.
 
 # 1.5 Establish functions
  Step1: prepare a list of design functions.
