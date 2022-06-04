@@ -6,21 +6,22 @@ PN toy company wants to develop new type of toys with launching or throwing mech
 
                                                              Table 1: Questions and answers
 
-|sino|Questions|Answer|Objective|Function|Constraint|
-|----|----|----|----|----|----|
-|1|Do you want device to be automatic or manual|It should be semi-automatic |Objective|
-|2|Toy should be portable or fixed| It should be portable| Objective|
-|2|What should be the size range of the toy?|1ft approx|Constrains|
-|3|what should be the color configuration of the toy?|black and blue or attractive color |Objective|
-|4|How long it should be operated|1 to 1.5 hours |OBjective|
-|5|How do you want the device to be operated using Bluetooth or wifi |Bluetooth||Function|
-|6|What it should shoot?|Foam bullets|Function|
-|7|How it should be controlled?|mobile or RC|Function|
-|8|At what speed it should shoot?|3m/s to 4m/s|Function|
-|9|For what age children do you want?|5 to 6 years |Constrains|
-|10|What should be the range of cost?|with in Rs 4000|Constrains|
-|11|What material it should be made up of?|Plastic|Objective|
-|12|What should be the weight of the toy?|400 gm |Constrains|
+|sino|Questions|Answer|Objective/Function/Constraint|
+|----|----|----|----|
+|1|Do you want device to be automatic or manual?|It should be semi-automatic |Objective|
+|2|Toy should be portable or fixed?| It should be portable| Objective|
+|3|What should be the size range of the toy?|1ft approx|Constrains|
+|4|what should be the color configuration of the toy?|black and blue or attractive color |Objective|
+|5|should the device to be user friendly ?|yes |Objective|
+|6|How do you want the device to be operated using Bluetooth or wifi |Bluetooth| Function|
+|7|What it should shoot?|Foam bullets |Function|
+|8|How it should be controlled?|mobile or RC |Function|
+|9|At what speed it should shoot?|3m/s to 4m/s |Function|
+|10|For what age children do you want?|5 to 6 years |Constrains|
+|11|What should be the range of cost?|with in Rs 4000|Constrains|
+|12|What material it should be made up of?|Plastic|Objective|
+|13|What should be the weight of the toy?| less then 500 gm |Constrains|
+|14|How many bullets it should shoot at a time?|one bullet at a time|Constrains|
 
 # 1.2 Basic survey and requirements
                                                             Table 2: Observation from a literature survey
@@ -46,7 +47,7 @@ Step 1: Prepare a list of design objectives
 
 # Problem definition version 1.1:
  
-Design a semi automatic launching toy which is able to shoot the bullet, it should be portable and user friendly and light weight.
+Design a semi automatic launching toy which is able to shoot the bullet, it should be portable, user friendly and light weight.
 
 # 1.4 Identifying constraints
  Step 1: Prepare a list of design constraints
