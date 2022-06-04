@@ -1,6 +1,6 @@
 #Group 15
-# Need statement:
-PN toy comapny wants to develop new type of toys with launching or throwing mechanisms durable and safe to handle.
+ # Need statement:
+PN toy company wants to develop new type of toys with launching or throwing mechanisms durable and safe to handle.
 
 # 1.1 Questions and answers
 
@@ -8,7 +8,7 @@ PN toy comapny wants to develop new type of toys with launching or throwing mech
 
 |sino|Questions|Answer|Objective|Function|Constraint|
 |----|----|----|----|----|----|
-|1|Do you want it to be automatic?|It should be semi-auto matic|Yes|||
+|1|Do you want device to be automatic or manual|It should be semi-automatic |Objective|||
 |2|What should be the size range of the toy?|1ft approx|Yes|||
 |3|what should be the color configuration of the toy?|black and blue or attractive color|Yes|||
 |4|How long it should be operated?|1 to 1.5 hours |Yes|||
