@@ -34,5 +34,13 @@
 |6|Body|Metal|Plastic|Fibres|<img src="https://user-images.githubusercontent.com/105427686/171915930-2b91d863-7b65-4758-8b98-342b407fa32f.jpg" height="300" width="300">|<img src="https://user-images.githubusercontent.com/105427686/171916761-38107b0d-1686-42ca-a346-4421e516d5be.jpg" height="300" width="300">|<img src="https://user-images.githubusercontent.com/105427686/171916109-c5aa0742-1414-4a3c-9c02-168bba2431db.jpg" height="300" width="300">|
 |7|Type of bullet|Plastic|Rubber|Foam|<img src="https://user-images.githubusercontent.com/105427686/171917004-1dcfa5ad-bd84-4290-94d3-3a8f57ee687e.jpg" height="300" width="300">|<img src="https://user-images.githubusercontent.com/105427686/171917724-bce1287f-4422-4f10-86af-16f4fecf4201.jpeg" height="300" width="300">|<img src="https://user-images.githubusercontent.com/105427686/171917856-cb6c73e1-4ac3-4225-bbde-edcd3ac01691.jpg" height="300" width="300">|
 |8|Controller|Arduino AtMega 2560|NODE Mcu|Arduino UNO|<img src="https://user-images.githubusercontent.com/105427686/171917992-ad46201c-23d5-4cb2-b285-03ff26fce2d6.jpg" height="300" width="300">|<img src="https://user-images.githubusercontent.com/105427686/171918172-f37faf64-0481-418f-9fab-73cc096b8077.jpg" height="300" width="300">|<img src="https://user-images.githubusercontent.com/105427686/171918509-e6723a09-1b3a-4750-9d00-d78b294b882a.jpg" heigth="300" width="300">|
+       
+                                               Fig3:morphological chat 
+
+# 2.6 concept generation
+
+# 2.6.1 concept 1
+![design1](https://user-images.githubusercontent.com/105428024/172003245-a4affd4c-14c5-4527-9f8a-b9b104c70d2f.jpeg)
+
 
 
