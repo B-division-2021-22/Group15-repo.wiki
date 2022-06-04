@@ -43,11 +43,11 @@ Step 1: Prepare a list of design objectives
 |-----|----------|
 |01|Device should be semi-automatic|
 |02|Device should be portable|
-|03|Machine should be user friendly|
+|03|Device should be user friendly|
 
 # Problem definition version 1.1:
  
-Design a semi automatic launching toy which is able to shoot the bullet, it should be portable, user friendly and light weight.
+Design a semi automatic launching toy which is able to shoot the bullet with certain angle and proper distance, it should be portable, user friendly and light weight.
 
 # 1.4 Identifying constraints
  Step 1: Prepare a list of design constraints
@@ -55,15 +55,16 @@ Design a semi automatic launching toy which is able to shoot the bullet, it shou
 
 |Sl.no|Constraints|
 |-----|-----------|
-|01|the weight of the machine is approx. 400g|
-|02|the dimensions of the device are 1ftX1ftX1ft|
+|01|The weight of the machine is approx 500g|
+|02|The dimensions of the device are 1ftX1ftX1ft|
 |03|The budget should be around Rs3000-4000|
-|04|Th colour of the device should be blue or black|
+|04|The colour of the device should be blue or black|
 |05|Device should shoot 1 bullet at a time|
 |06|The device should work for about 1-1.5 hrs. continuously|
+|07|the device should be less weighted|
 
 # Problem definition 1.2:
-Design a semi automatic launching toy which is able to shoot the bullet, it should be portable and user friendly, light weight and device should be able to shoot 1 bullet at a time, budget to build shouldn't exceed Rs4000 , colour oof the device should be blue or black, The device should work for about 1-1.5 hrs. continuously.
+Design a semi automatic launching toy which is able to shoot the bullet with certain angle and distance, it should be portable , user friendly and light weight and device should be able to shoot 1 bullet at a time, budget to build shouldn't exceed Rs4000 , colour of the device should be blue or black, The device should work for about 1-1.5 hrs. continuously.
 
 # 1.5 Establish functions
  Step1: prepare a list of design functions.
@@ -77,10 +78,10 @@ Design a semi automatic launching toy which is able to shoot the bullet, it shou
 |04|Angle of launcher|
 |05|Speed of bullet|
 |06|Shoot bullet|
-|07|Indicate the process has been completed
+|07|Indicate the process has been completed|
 
 # Problem definition 1.3
-Design a semi automatic launching toy which is able to shoot the bullet, it should be portable and user friendly, light weight and device should be able to shoot 1 bullet at a time, budget to build shouldn't exceed Rs4000 , colour of the device should be blue or black, The device should work for about 1-1.5 hrs. continuously. Device should indicate the user after shooting the bullet,the toy should shoot the bullet with minimum speed of 3m/s to 4m/s.
+Design a semi automatic Toy launcher which is able to shoot the bullet with certain angle and proper distance, it should be portable, user friendly and light weight and device should be able to shoot 1 bullet at a time, budget to build shouldn't exceed Rs4000 ,Toy can store minimum 4 bullets .colour of the device should be blue or black, The device should work for about 1-1.5 hrs. continuously. Device should indicate the user after shooting the bullet ,the toy should shoot the bullet with minimum speed of 3m/s to 4m/s.
 
 
 
