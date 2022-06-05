@@ -10,7 +10,7 @@
 |05|store bullet|
 |06|speed of bullet|
 |07|Take 1 bullet at a time|
-|08|shoot|
+|08|shoot the object|
 # 2.2  Function Tree
 ![function tree](https://user-images.githubusercontent.com/105428024/171609480-68a1ba58-1996-4d7c-9ddd-13076ebc4ffd.JPG)
 # 2.3 Function Clustering 
@@ -40,23 +40,27 @@
 # 2.6 concept generation
 
 # 2.6.1 concept 1
-|<img src="https://user-images.githubusercontent.com/105428024/172003245-a4affd4c-14c5-4527-9f8a-b9b104c70d2f.jpeg" height="500" width="500">|
+|<img src="https://user-images.githubusercontent.com/105428024/172003245-a4affd4c-14c5-4527-9f8a-b9b104c70d2f.jpeg" height="700" width="700">|
 
-                         Fig 5:coceptual design 1
+                                        Fig 5:conceptual design 1
 
                
 #2.6.2 Concept 2
 
-#2.6.3 Concept 3
-![design 3](https://user-images.githubusercontent.com/105428024/172003593-0915e358-b8dd-4ed6-b76f-a8301bda894c.jpeg)
+|<img src="https://user-images.githubusercontent.com/105428024/172053992-5a0fa71b-3f0a-418b-8c0c-a4456fe9ee81.jpeg" height =700 width=700>|
 
-                           Fig 6:conceptqul design 3
+                                    Fig 5:conceptual design 2
+
+#2.6.3 Concept 3
+|<img src ="https://user-images.githubusercontent.com/105428024/172003593-0915e358-b8dd-4ed6-b76f-a8301bda894c.jpeg" height =700width=700>|
+
+                               Fig 6:conceptual design 3
 
 
 #2.6.4 concept 4
-|![db1c5557-2edd-4741-8354-ae78793375bf](https://user-images.githubusercontent.com/105428024/172003509-aa8dde7a-6cd0-4b71-82e6-34146b329d58.jpg)|
+|<img src="https://user-images.githubusercontent.com/105428024/172003509-aa8dde7a-6cd0-4b71-82e6-34146b329d58.jpg" height=700 width=700>|
 
 
-                                Fig 7. Conceptaul Design 4
+                                     Fig 7. Conceptual Design 4
 
 
