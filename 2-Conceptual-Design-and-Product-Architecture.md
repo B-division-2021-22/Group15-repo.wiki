@@ -45,18 +45,21 @@
                                         Fig 5:conceptual design 1
 
                
-#2.6.2 Concept 2
+# 2.6.2 Concept 2
 
-|<img src="https://user-images.githubusercontent.com/105428024/172053992-5a0fa71b-3f0a-418b-8c0c-a4456fe9ee81.jpeg" height="700" width="700">|
+|<img src="https://user-images.githubusercontent.com/105428024/172053992-5a0fa71b-3f0a-418b-8c0c-a4456fe9ee81.jpeg" height =700 width=700>|
+
                                     Fig 5:conceptual design 2
 
-#2.6.3 Concept 3
-|<img src ="https://user-images.githubusercontent.com/105428024/172003593-0915e358-b8dd-4ed6-b76f-a8301bda894c.jpeg" height="700" width="700">|
+# 2.6.3 Concept 3
 
-                               Fig 6:conceptual design 3
+|<img src="https://user-images.githubusercontent.com/105428024/172003593-0915e358-b8dd-4ed6-b76f-a8301bda894c.jpeg" height =700 width=700>|
+
+                                  Fig 6:conceptual design 3
 
 
-#2.6.4 concept 4
+# 2.6.4 concept 4
+
 |<img src="https://user-images.githubusercontent.com/105428024/172003509-aa8dde7a-6cd0-4b71-82e6-34146b329d58.jpg" height=700 width=700>|
 
 
