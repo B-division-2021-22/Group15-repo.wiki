@@ -14,10 +14,10 @@ PN toy company wants to develop new type of toys with launching or throwing mech
 |4|what should be the color configuration of the toy?|black and blue or attractive color |Objective|
 |5|should the device to be user friendly ?|yes |Objective|
 |6|How do you want the device to be operated using Bluetooth or wifi |Bluetooth| Function|
-|7|What it should shoot?|Foam bullets |Function|
+|7|What it should shoot?|Foam bullets |constrains|
 |8|How it should be controlled?|mobile or RC |Function|
 |9|At what speed it should shoot?|3m/s to 4m/s |Function|
-|10|For what age children do you want?|5 to 6 years |Constrains|
+|10|what   other features are expected | It should have a indicator| Function|
 |11|What should be the range of cost?|with in Rs 4000|Constrains|
 |12|What material it should be made up of?|Plastic|Objective|
 |13|What should be the weight of the toy?| less then 500 gm |Constrains|
