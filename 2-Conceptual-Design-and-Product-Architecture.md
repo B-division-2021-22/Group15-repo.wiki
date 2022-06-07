@@ -51,7 +51,8 @@
                
 # 2.6.2 Concept 2
 
-|<img src="https://user-images.githubusercontent.com/105428024/172053992-5a0fa71b-3f0a-418b-8c0c-a4456fe9ee81.jpeg" height =700 width=700>|
+|<img src="https://user-images.githubusercontent.com/105427686/172290425-6d981f05-f477-4d59-80f1-41d66493f42a.jpg" height="700" width="700">|
+
 
                                     Fig 5:conceptual design 2
 
