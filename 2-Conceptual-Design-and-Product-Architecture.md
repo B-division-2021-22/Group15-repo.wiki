@@ -43,7 +43,8 @@
 # 2.6 concept generation
 
 # 2.6.1 concept 1
-|<img src="https://user-images.githubusercontent.com/105428024/172003245-a4affd4c-14c5-4527-9f8a-b9b104c70d2f.jpeg" height="700" width="700">|
+|<img src="https://user-images.githubusercontent.com/105427686/172289246-7a6bd9cd-036c-4ad3-88f0-7d7dce8a5ac6.png" height="700" width="700">|
+
 
                                         Fig 5:conceptual design 1
 
