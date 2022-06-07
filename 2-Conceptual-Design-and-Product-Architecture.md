@@ -14,9 +14,13 @@
 # 2.2  Function Tree
 |![Screenshot (22)](https://user-images.githubusercontent.com/105428024/172056843-5df5745c-f5a9-4acf-b53e-b369e67bd7d5.png)|
 
+                                       Fig1:function tree 
+
 # 2.3 Function Clustering 
 
 ![function clustering](https://user-images.githubusercontent.com/105427199/171613443-9dc07fcf-706d-442d-9085-0b9ffea3c648.png)
+
+                                      fig2:Function clustering
 
 # 2.4 Sub Systems Identified
 
