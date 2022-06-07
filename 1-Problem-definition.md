@@ -19,7 +19,7 @@ PN toy company wants to develop a new type of toy with launching or throwing mec
 |9|At what speed it should shoot?|3m/s to 4m/s |Function|
 |10|what other features are expected | It should have an indicator| Function|
 |11|What should be the range of cost?| with in Rs 4000|Constrains|
-|12|What material it should be made up of?|Plastic|Objective|
+|12|What material it should be made up of?|Plastic 0r acrylic |Objective|
 |13|What should be the weight of the toy?| less than 500 gm |Constrains|
 |14|How many bullets it should shoot at a time?|one bullet at a time|Constrains|
 
