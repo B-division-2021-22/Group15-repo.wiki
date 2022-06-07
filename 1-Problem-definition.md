@@ -68,7 +68,7 @@ Design a semi-automatic Toy launcher that is able to shoot the bullet at a certa
 |07|the device should be less weighted|
 
 # Problem definition 1.2:
-Design a semi automatic Toy launcher which is able to shoot the bullet with certain angle and distance, it should be portable , user friendly and light weight and device should be able to shoot 1 bullet at a time, budget to build shouldn't exceed Rs4000. The size of the toy should be  15×12×14inches approx , colour of the device should be blue or black. The device should work for about 1-1.5 hrs. continuously.
+Design a semi automatic Toy launcher which is able to shoot the bullet with certain angle and distance, it should be portable , user friendly and light weight and device should be able to shoot 1 bullet at a time, budget to build shouldn't exceed Rs4000. The size of the toy should be  15×12×14inches approx , colour of the device should be blue or black. The device should work for about 30-40 min continuously.
 
 # 1.5 Establish functions
  Step1: prepare a list of design functions.
@@ -85,7 +85,7 @@ Design a semi automatic Toy launcher which is able to shoot the bullet with cert
 |07|Indicate the process has been completed|
 
 # Problem definition 1.3
-Design a semi automatic Toy launcher which is able to shoot the bullet with certain angle and proper distance, it should be portable, user friendly and light weight. The device should be able to shoot 1 bullet at a time, budget to build shouldn't exceed Rs4000. The size of the toy should be  15×12×14inches approx . Toy can store minimum 4 bullets .colour of the device should be blue or black, The device should work for about 1-1.5 hrs. continuously. Device should indicate the user after shooting the bullet.The toy should shoot the bullet with minimum speed of 3m/s to 4m/s.
+Design a semi automatic Toy launcher which is able to shoot the bullet with certain angle and proper distance, it should be portable, user friendly and light weight. The device should be able to shoot 1 bullet at a time, budget to build shouldn't exceed Rs4000. The size of the toy should be  15×12×14inches approx . Toy can store minimum 4 bullets .colour of the device should be blue or black, The device should work for about 30-40 min continuously. Device should indicate the user after shooting the bullet.The toy should shoot the bullet with minimum speed of 3m/s to 4m/s.
 
 
 
