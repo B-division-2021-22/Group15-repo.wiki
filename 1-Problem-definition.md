@@ -72,7 +72,9 @@ Design a semi automatic Toy launcher which is able to shoot the bullet with cert
 
 # 1.5 Establish functions
  Step1: prepare a list of design functions.
+
                                              Table 5:Identified functions
+
 
 |Sl.no|Functions|
 |-----|---------|
