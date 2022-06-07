@@ -11,7 +11,7 @@ PN toy company wants to develop a new type of toy with launching or throwing mec
 |1|Do you want the device to be automatic or manual?|It should be semi-automatic |Objective|
 |2|Toy should be portable or fixed?| It should be portable| Objective|
 |3|What should be the size range of the toy?|15inches * 12 inches * 14 inches approx|Constrains|
-|4|what should be the color configuration of the toy?|black and blue or attractive color |Objective|
+|4|what should be the color configuration of the toy?|black or blue  |constraints|
 |5|should the device be user friendly ?|yes |Objective|
 |6|How do you want the device to be operated using Bluetooth or wifi |Bluetooth| Function|
 |7|What it should shoot?|Foam bullets |constrains|
