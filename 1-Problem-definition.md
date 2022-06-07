@@ -1,4 +1,4 @@
-#Group 15
+# Group 15
  # Need statement:
 PN toy company wants to develop new type of toys with launching or throwing mechanisms durable and safe to handle.
 
@@ -36,8 +36,10 @@ PN toy company wants to develop new type of toys with launching or throwing mech
 
 # 1.3 Identifying Client's Objectives
 
-Step 1: Prepare a list of design objectives
+Step 1: Prepare a list of design objectives 
+
                                                             Table 3: Objectives identified
+
 
 |Sl.no|Objectives|
 |-----|----------|
@@ -51,7 +53,9 @@ Design a semi automatic Toy launcher which is able to shoot the bullet with cert
 
 # 1.4 Identifying constraints
  Step 1: Prepare a list of design constraints
+
                                                    Table 4: Identified constraints
+
 
 |Sl.no|Constraints|
 |-----|-----------|
