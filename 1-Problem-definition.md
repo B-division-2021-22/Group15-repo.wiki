@@ -13,7 +13,7 @@ PN toy company wants to develop a new type of toy with launching or throwing mec
 |3|What should be the size range of the toy?|15inches * 12 inches * 14 inches approx|Constrains|
 |4|what should be the color configuration of the toy?|black or blue  |constraints|
 |5|should the device be user friendly ?|yes |Objective|
-|6|How do you want the device to be operated using Bluetooth or wifi |Bluetooth| Function|
+|6|How do you want the device to be operated.| Bluetooth or wifi | Function|
 |7|What it should shoot?|Foam bullets |constrains|
 |8|How it should be controlled?|mobile or RC |Function|
 |9|At what speed it should shoot?|3m/s to 4m/s |Function|
