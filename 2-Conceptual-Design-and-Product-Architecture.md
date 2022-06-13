@@ -68,8 +68,8 @@
 
 
 # 2.6.4 Concept 4
+![Screenshot (24)](https://user-images.githubusercontent.com/105428024/173359325-dc7907ce-5864-4279-97ff-8049cb3396f5.png)
 
-|<img src="https://user-images.githubusercontent.com/105428024/172003509-aa8dde7a-6cd0-4b71-82e6-34146b329d58.jpg" height=700 width=700>|
 
 
                                      Fig 7. Conceptual Design 4
