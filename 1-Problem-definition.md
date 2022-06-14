@@ -36,7 +36,7 @@ PN toy company wants to develop a new type of toy with launching or throwing mec
 
 # 1.3 Identifying Client's Objectives
 
-Step 1: Prepare a list of design objectives 
+Prepare a list of design objectives 
 
                                                             Table 3: Objectives identified
 
@@ -52,7 +52,7 @@ Step 1: Prepare a list of design objectives
 Design a semi-automatic Toy launcher that is able to shoot the bullet at a certain angle and proper distance, it should be portable, user-friendly, and lightweight.
 
 # 1.4 Identifying constraints
- Step 1: Prepare a list of design constraints
+ Prepare a list of design constraints
 
                                                    Table 4: Identified constraints
 
@@ -71,7 +71,7 @@ Design a semi-automatic Toy launcher that is able to shoot the bullet at a certa
 Design a semi-automatic Toy launcher which is able to shoot the bullet with certain angle and distance, it should be portable , user friendly and lightweight and the device should be able to shoot 1 bullet at a time, budget to build shouldn't exceed Rs4000. The size of the toy should be  15×12×14inches approx , colour of the device should be blue or black. The device should work for about 30-40 min continuously.
 
 # 1.5 Establish functions
- Step1: prepare a list of design functions.
+ prepare a list of design functions.
 
                                              Table 5:Identified functions
 
