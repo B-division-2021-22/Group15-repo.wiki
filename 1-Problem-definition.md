@@ -16,7 +16,7 @@ PN toy company wants to develop a new type of toy with launching or throwing mec
 |6|How do you want the device to be operated.| Bluetooth or wifi | Function|
 |7|What it should shoot?|Foam bullets |constrains|
 |8|How it should be controlled?|mobile or RC |Function|
-|9|At what speed it should shoot?|3m/s to 4m/s |Function|
+|9|How much rang it should cover?|3m/s to 4m/s |Function|
 |10|what other features are expected | It should have an indicator| Function|
 |11|What should be the range of cost?| within Rs 4000|Constrains|
 |12|What material it should be made up of?|Plastic 0r acrylic |Objective|
@@ -87,7 +87,7 @@ Design a semi-automatic Toy launcher which is able to shoot the bullet with cert
 |07|Indicate the process has been completed|
 
 # Problem definition 1.3
-Design a semi-automatic Toy launcher which is able to shoot the bullet with certain angle and proper distance, it should be portable, user friendly and lightweight. The device should be able to shoot 1 bullet at a time, the budget to build shouldn't exceed Rs4000. The size of the toy should be  15×12×14inches approx . Toy can store a minimum of 4 bullets .colour of the device should be blue or black, The device should work for about 30-40 min continuously. The device should indicate the user after shooting the bullet.The toy should shoot the bullet with a minimum speed of 3m/s to 4m/s.
+Design a semi-automatic Toy launcher which is able to shoot the bullet with certain angle and proper distance, it should be portable, user friendly and lightweight. The device should be able to shoot 1 bullet at a time, the budget to build shouldn't exceed Rs4000. The size of the toy should be  15×12×14inches approx . Toy can store a minimum of 4 bullets .colour of the device should be blue or black, The device should work for about 30-40 min continuously. The device should indicate the user after shooting the bullet.
 
 
 
