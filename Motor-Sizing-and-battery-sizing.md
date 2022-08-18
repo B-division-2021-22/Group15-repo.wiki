@@ -1,5 +1,5 @@
 ## 1.motor sizing  
-
+### part 1
 1.-> mass of the body(m)=0.274kg
 
 2.f=mug
@@ -20,6 +20,29 @@
 
 10.->motor required =200rpm
 
+### part 2
+
+1.->dimension of nurf bullet =7.2 * 1.3 cm
+
+2.->volume=9.36 * 1g\cm^3
+
+3.->mass=9.36*2 bullets
+
+4.->Total mass=0.01872kg
+
+5.->F= U * m* g
+
+6.->F=0.2201N
+
+7.->Torque=0.2201 * 5
+
+8.->T=1.1005N-cm
+
+9.->T=0.112kg-cm
+
+10.-> motor required =500rpm
+
+
 ## Power calculation
  
 ### 1. DC motor
@@ -38,19 +61,19 @@ LOAD current of dc motor=300mA @12V
 
 Dc motor:-2A@12v 
 
-### 2.->ARDUINO
+### 2.->NODE MC
 
-1.one  arudino of 200mA
+1.one NODE of 300mA
 
 2.LED and driver of 100mA
 
-=200mA*1+ 100mA*2
+=300mA*2+ 100mA*1
 
-=400mA*1.5
+=700mA*1.5
 
 =1A@5v
 
-ARUDINO:-1A@5v
+Node MCU:-1A@5v
 
 power required of one adapter of 12V @ 1A and another  adapter of 5V @ 1A.
 
