@@ -63,7 +63,7 @@ Dc motor:-2A@12v
 
 ### 2.->NODE MC
 
-1.one NODE of 300mA
+1.one NODE MCU of 300mA
 
 2.LED and driver of 100mA
 
@@ -71,11 +71,11 @@ Dc motor:-2A@12v
 
 =700mA*1.5
 
-=1A@5v
+=2A@5v
 
-Node MCU:-1A@5v
+Node MCU:-2A@5v
 
-power required of one adapter of 12V @ 1A and another  adapter of 5V @ 1A.
+power required of one adapter of 12V @ 2A and another  adapter of 5V @ 2A.
 
 
 
