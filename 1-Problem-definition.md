@@ -11,7 +11,7 @@ PN toy company wants to develop a new type of toy with launching or throwing mec
 |1|Do you want the device to be automatic or manual?|It should be semi-automatic |Objective|
 |2|Toy should be portable or fixed?| It should be portable| Objective|
 |3|What should be the size range of the toy?|15inches * 12 inches * 14 inches approx|Constrains|
-|4|what should be the colour configuration of the toy?|black or blue  |constraints|
+|4|what should be the colour configuration of the toy?|black or blue or white  |constraints|
 |5|should the device be user-friendly?|yes |Objective|
 |6|How do you want the device to be operated.| Bluetooth or wifi | Function|
 |7|What it should shoot?|Foam bullets |constrains|
@@ -19,7 +19,7 @@ PN toy company wants to develop a new type of toy with launching or throwing mec
 |9|How much rang it should cover?|3m/s to 4m/s |Function|
 |10|what other features are expected | It should have an indicator| Function|
 |11|What should be the range of cost?| within Rs 4000|Constrains|
-|12|What material it should be made up of?|Plastic 0r acrylic |Objective|
+|12|What material it should be made up of?|Plastic or acrylic |Objective|
 |13|What should be the weight of the toy?| less than 500 gm |Constrains|
 |14|How many bullets it should shoot at a time?|one bullet at a time|Constrains|
 
