@@ -30,7 +30,7 @@ PN toy company wants to develop a new type of toy with launching or throwing mec
 |-----|-------------------------| ------------|
 |1|Weight of device|It should be portable|
 |2|Cost|Device should be built with a minimum budget|
-|3|No of bullets to be shot |It should shoot 1 bullet at a time|
+|3|No of bullets to be shoot |It should shoot 1 bullet at a time|
 |4|Materials to be used|Materials should be lightweight|
 |5|Operation hours|The device should be operated for 30-40 min|
 
