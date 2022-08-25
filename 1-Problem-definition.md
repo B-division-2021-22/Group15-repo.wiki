@@ -11,7 +11,7 @@ PN toy company wants to develop a new type of toy with launching or throwing mec
 |1|Do you want the device to be automatic or manual?|It should be semi-automatic |Objective|
 |2|Toy should be portable or fixed?| It should be portable| Objective|
 |3|What should be the size range of the toy?|15inches * 12 inches * 14 inches approx|Constrains|
-|4|what should be the colour configuration of the toy?|black or blue or white  |constraints|
+|4|what should be the colour configuration of the toy?|black  or white  |constraints|
 |5|should the device be user-friendly?|yes |Objective|
 |6|How do you want the device to be operated.| Bluetooth or wifi | Function|
 |7|What it should shoot?|Foam bullets |constrains|
@@ -62,13 +62,13 @@ Design a semi-automatic Toy launcher that is able to shoot the bullet at a certa
 |01|The weight of the machine is approx 500g|
 |02|The dimensions of the device are 15×12×14inches approx|
 |03|The budget should be around Rs3000-4000|
-|04|The color of the device should be blue or black|
+|04|The color of the device should be white or black|
 |05|Device should shoot 1 bullet at a time|
 |06|The device should work for about 30-40 min. continuously|
 |07|the device should be less weighted|
 
 # Problem definition 1.2:
-Design a semi-automatic Toy launcher which is able to shoot the bullet with certain angle and distance, it should be portable , user friendly and lightweight and the device should be able to shoot 1 bullet at a time, budget to build shouldn't exceed Rs4000. The size of the toy should be  15×12×14inches approx , colour of the device should be blue or black. The device should work for about 30-40 min continuously.
+Design a semi-automatic Toy launcher which is able to shoot the bullet with certain angle and distance, it should be portable , user friendly and lightweight and the device should be able to shoot 1 bullet at a time, budget to build shouldn't exceed Rs4000. The size of the toy should be  15×12×14inches approx , colour of the device should be white or black. The device should work for about 30-40 min continuously.
 
 # 1.5 Establish functions
  prepare a list of design functions.
@@ -87,7 +87,7 @@ Design a semi-automatic Toy launcher which is able to shoot the bullet with cert
 |07|Indicate the process has been completed|
 
 # Problem definition 1.3
-Design a semi-automatic Toy launcher which is able to shoot the bullet with certain angle and proper distance, it should be portable, user friendly and lightweight. The device should be able to shoot 1 bullet at a time, the budget to build shouldn't exceed Rs4000. The size of the toy should be  15×12×14inches approx . Toy can store a minimum of 4 bullets .colour of the device should be blue or black, The device should work for about 30-40 min continuously. The device should indicate the user after shooting the bullet.
+Design a semi-automatic Toy launcher which is able to shoot the bullet with certain angle and proper distance, it should be portable, user friendly and lightweight. The device should be able to shoot 1 bullet at a time, the budget to build shouldn't exceed Rs4000. The size of the toy should be  15×12×14inches approx . Toy can store a minimum of 4 bullets .colour of the device should be white or black, The device should work for about 30-40 min continuously. The device should indicate the user after shooting the bullet.
 
 
 
