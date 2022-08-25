@@ -12,13 +12,15 @@
 |07|Take 1 bullet at a time|
 |08|Shoot the object|
 # 2.2  Function Tree
-|![Screenshot (22)](https://user-images.githubusercontent.com/105428024/172056843-5df5745c-f5a9-4acf-b53e-b369e67bd7d5.png)|
+|
+![Screenshot (33)](https://user-images.githubusercontent.com/105428024/186687577-591cf370-4b1c-4918-a268-c7c968b09fd6.png)|
 
                                        Fig1:function tree 
 
 # 2.3 Function Clustering 
 
-![function clustering](https://user-images.githubusercontent.com/105427199/171613443-9dc07fcf-706d-442d-9085-0b9ffea3c648.png)
+![Screenshot (32)](https://user-images.githubusercontent.com/105428024/186687772-67f4b76b-4bf6-45df-bd09-05ef7a25cf52.png)
+
 
                                       fig2:Function clustering
 
@@ -36,11 +38,10 @@
 |2|Angle of launcher|Servo motor<img src="https://user-images.githubusercontent.com/105427686/171908403-35d45612-7054-4019-a1e0-7c31c84dfb0f.jpg" height="300" width="300">|Pulley mechanism<img src="https://user-images.githubusercontent.com/105427686/171879384-012ec696-4db1-4c81-b160-19a58052a735.gif" height="300" width="300">|gear mechanism<img src="https://user-images.githubusercontent.com/105427686/171909281-b2d8ccf0-c273-4a39-a3fc-ab490378ba9c.jpg" height="300" width="300">|
 |3|Storage of bullet|Cylindrical<img src="https://user-images.githubusercontent.com/105427686/171910682-cc8f1ca6-aeac-48cf-a7bd-9fa6cd2b95a1.png" height="300" width="300">|rectangular<img src="https://user-images.githubusercontent.com/105427686/171910682-cc8f1ca6-aeac-48cf-a7bd-9fa6cd2b95a1.png" height="300" width="300">|Trapezium<img src="https://user-images.githubusercontent.com/105427686/171911142-42ac4dd0-f6c9-49c4-b4c0-d82eac067fce.jpg" height="300" width="300">|
 |4|Wheels|Belt mechanism<img src="https://user-images.githubusercontent.com/105427686/173498015-082dd44f-3f53-4cf1-b330-cf4facd28b77.jpg" height="300" width="300">|Macenum Tyres<img src="https://user-images.githubusercontent.com/105427686/171911648-820b2e0f-e9b1-44b8-8f22-faadc83fb302.jpg" height="300" width="300">|Rubber wheels<img src="https://user-images.githubusercontent.com/105427686/171911810-bc171f23-d01e-402d-89a2-f72d09912d36.jpg" hight="300" width="300">|
-|5|Indication|LED lights<img src="https://user-images.githubusercontent.com/105427686/171915037-2d083782-585b-4c42-9bd6-6e22975a405e.jpg" height="300" width="300">|Speaker<img src="https://user-images.githubusercontent.com/105427686/171915202-73123875-bb88-47bc-a160-5f589028dfb5.jpg" height="300" width="300">|Buzzer<img src="https://user-images.githubusercontent.com/105427686/171915451-5aacf457-de21-4794-829b-13ac2bfb90c5.jpg" height="300" width="300">|
-|6|Body|Metal<img src="https://user-images.githubusercontent.com/105427686/171915930-2b91d863-7b65-4758-8b98-342b407fa32f.jpg" height="300" width="300">|Plastic<img src="https://user-images.githubusercontent.com/105427686/171916761-38107b0d-1686-42ca-a346-4421e516d5be.jpg" height="300" width="300">|Fibres<img src="https://user-images.githubusercontent.com/105427686/171916109-c5aa0742-1414-4a3c-9c02-168bba2431db.jpg" height="300" width="300">|
-|7|Type of bullet|Plastic<img src="https://user-images.githubusercontent.com/105427686/171917004-1dcfa5ad-bd84-4290-94d3-3a8f57ee687e.jpg" height="300" width="300">|Rubber<img src="https://user-images.githubusercontent.com/105427686/171917724-bce1287f-4422-4f10-86af-16f4fecf4201.jpeg" height="300" width="300">|Foam<img src="https://user-images.githubusercontent.com/105427686/171917856-cb6c73e1-4ac3-4225-bbde-edcd3ac01691.jpg" height="300" width="300">|
-|8|Operating|Arduino AtMega 2560<img src="https://user-images.githubusercontent.com/105427686/171917992-ad46201c-23d5-4cb2-b285-03ff26fce2d6.jpg" height="300" width="300">|NODE Mcu<img src="https://user-images.githubusercontent.com/105427686/171918172-f37faf64-0481-418f-9fab-73cc096b8077.jpg" height="300" width="300">|Arduino UNO<img src="https://user-images.githubusercontent.com/105427686/171918509-e6723a09-1b3a-4750-9d00-d78b294b882a.jpg" heigth="300" width="300">|
-|9|Shooting of bullet(launcher)|Spring mechanism<img src="https://user-images.githubusercontent.com/105428024/172199554-bef86942-2cae-4519-b936-5c0335a47bad.png" height="300" width="300">| Gear motor<img src="https://user-images.githubusercontent.com/105428024/172199714-8ababb74-25da-4915-b284-b3fc5bb89dea.jpg" height="300" width="300">| Stepper motor<img src="https://user-images.githubusercontent.com/105428024/172199929-3065b97f-383c-40ad-bef6-52015a1ac408.jpg" height="300" width="300">|
+|5|Body|Metal<img src="https://user-images.githubusercontent.com/105427686/171915930-2b91d863-7b65-4758-8b98-342b407fa32f.jpg" height="300" width="300">|Plastic<img src="https://user-images.githubusercontent.com/105427686/171916761-38107b0d-1686-42ca-a346-4421e516d5be.jpg" height="300" width="300">|Fibres<img src="https://user-images.githubusercontent.com/105427686/171916109-c5aa0742-1414-4a3c-9c02-168bba2431db.jpg" height="300" width="300">|
+|6|Type of bullet|Plastic<img src="https://user-images.githubusercontent.com/105427686/171917004-1dcfa5ad-bd84-4290-94d3-3a8f57ee687e.jpg" height="300" width="300">|Rubber<img src="https://user-images.githubusercontent.com/105427686/171917724-bce1287f-4422-4f10-86af-16f4fecf4201.jpeg" height="300" width="300">|Foam<img src="https://user-images.githubusercontent.com/105427686/171917856-cb6c73e1-4ac3-4225-bbde-edcd3ac01691.jpg" height="300" width="300">|
+|7|Operating|Arduino AtMega 2560<img src="https://user-images.githubusercontent.com/105427686/171917992-ad46201c-23d5-4cb2-b285-03ff26fce2d6.jpg" height="300" width="300">|NODE Mcu<img src="https://user-images.githubusercontent.com/105427686/171918172-f37faf64-0481-418f-9fab-73cc096b8077.jpg" height="300" width="300">|Arduino UNO<img src="https://user-images.githubusercontent.com/105427686/171918509-e6723a09-1b3a-4750-9d00-d78b294b882a.jpg" heigth="300" width="300">|
+|8|Shooting of bullet(launcher)|Spring mechanism<img src="https://user-images.githubusercontent.com/105428024/172199554-bef86942-2cae-4519-b936-5c0335a47bad.png" height="300" width="300">| Gear motor<img src="https://user-images.githubusercontent.com/105428024/172199714-8ababb74-25da-4915-b284-b3fc5bb89dea.jpg" height="300" width="300">| Stepper motor<img src="https://user-images.githubusercontent.com/105428024/172199929-3065b97f-383c-40ad-bef6-52015a1ac408.jpg" height="300" width="300">|
                    Fig3:morphological chat 
 
 # 2.6 concept generation
