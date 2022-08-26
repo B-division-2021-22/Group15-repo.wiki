@@ -29,7 +29,6 @@
 1. Moving Unit
 2. Launching Unit
 3. Storage Unit
-4. Indication Unit
 
 # 2.5 Establishing means-Morphological Chart 
 |Sl.no|Functions|Mean 1|Mean 2|Mean 3|
