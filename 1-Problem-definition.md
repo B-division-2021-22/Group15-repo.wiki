@@ -11,17 +11,16 @@ PN toy company wants to develop a new type of toy with launching or throwing mec
 |1|Do you want the device to be automatic or manual?|It should be semi-automatic |Objective|
 |2|Toy should be portable or fixed?| It should be portable| Objective|
 |3|What should be the size range of the toy?|15inches * 12 inches * 14 inches approx|Constrains|
-|4|what should be the colour configuration of the toy?|black  or white  |constraints|
+|4|what should be the colour configuration of the toy?|black or white  |constraints|
 |5|should the device be user-friendly?|yes |Objective|
-|6|How do you want the device to be operated.| Bluetooth or wifi | Function|
-|7|What it should shoot?|Foam bullets |constrains|
+|6|How do you want the device to be operated?| Bluetooth or wifi | Function|
+|7|What it should shoot?|Foam bullets | constraints |
 |8|How it should be controlled?|mobile or RC |Function|
 |9|How much rang it should cover?|3m/s to 4m/s |Function|
-|10|what other features are expected | It should have an indicator| Function|
-|11|What should be the range of cost?| within Rs 4000|Constrains|
-|12|What material it should be made up of?|Plastic or acrylic |Objective|
-|13|What should be the weight of the toy?| less than 500 gm |Constrains|
-|14|How many bullets it should shoot at a time?|one bullet at a time|Constrains|
+|10|What should be the range of cost?| within Rs 4000|Constrains|
+|11|What material it should be made up of?|Plastic or acrylic |Objective|
+|12|What should be the weight of the toy?| less than 500 gm |Constrains|
+|13|How many bullets it should shoot at a time?|one bullet at a time|Constrains|
 
 # 1.2 Basic survey and requirements
                                                             Table 2: Observation from a literature survey
@@ -62,13 +61,13 @@ Design a semi-automatic Toy launcher that is able to shoot the bullet at a certa
 |01|The weight of the machine is approx 500g|
 |02|The dimensions of the device are 15×12×14inches approx|
 |03|The budget should be around Rs3000-4000|
-|04|The color of the device should be white or black|
+|04|The colour of the device should be white or black|
 |05|Device should shoot 1 bullet at a time|
 |06|The device should work for about 30-40 min. continuously|
 |07|the device should be less weighted|
 
 # Problem definition 1.2:
-Design a semi-automatic Toy launcher which is able to shoot the bullet with certain angle and distance, it should be portable , user friendly and lightweight and the device should be able to shoot 1 bullet at a time, budget to build shouldn't exceed Rs4000. The size of the toy should be  15×12×14inches approx , colour of the device should be white or black. The device should work for about 30-40 min continuously.
+Design a semi-automatic Toy launcher which is able to shoot the bullet at a certain angle and distance, it should be portable, user-friendly and lightweight and the device should be able to shoot 1 bullet at a time, budget to build shouldn't exceed Rs4000. The size of the toy should be  15×12×14inches approx, colour of the device should be white or black. The device should work for about 30-40 min continuously.
 
 # 1.5 Establish functions
  prepare a list of design functions.
@@ -84,10 +83,10 @@ Design a semi-automatic Toy launcher which is able to shoot the bullet with cert
 |04|Angle of launcher|
 |05|Speed of bullet|
 |06|Shoot bullet|
-|07|Indicate the process has been completed|
+
 
 # Problem definition 1.3
-Design a semi-automatic Toy launcher which is able to shoot the bullet with certain angle and proper distance, it should be portable, user friendly and lightweight. The device should be able to shoot 1 bullet at a time, the budget to build shouldn't exceed Rs4000. The size of the toy should be  15×12×14inches approx . Toy can store a minimum of 4 bullets .colour of the device should be white or black, The device should work for about 30-40 min continuously. The device should indicate the user after shooting the bullet.
+Design a semi-automatic Toy launcher which is able to shoot the bullet at a certain angle and proper distance, it should be portable, user-friendly and lightweight. The device should be able to shoot 1 bullet at a time, and the budget to build shouldn't exceed Rs4000. The size of the toy should be  15×12×14inches approx. The toy can store a minimum of 4 bullets .colour of the device should be white or black, The device should work for about 30-40 min continuously. The device should indicate the user after shooting the bullet.
 
 
 
